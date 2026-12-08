@@ -66,7 +66,7 @@ export function SiteHeader() {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 h-17 flex items-center justify-between">
         {/* Brand Wordmark (Text-based temporary logo) */}
         <Link
-          href="/"
+          href="https://www.sylvaauris.in/"
           onClick={() => setIsOpen(false)}
           className="font-serif text-xl sm:text-2xl tracking-[0.18em] text-ivory hover:text-muted-gold transition-colors duration-300 focus:outline-none focus-visible:ring-1 focus-visible:ring-muted-gold"
         >
